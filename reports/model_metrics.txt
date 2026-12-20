@@ -1,5 +1,5 @@
-Accuracy: 81.90%
-ROC-AUC: 0.8605
+Accuracy: 81.97%
+ROC-AUC: 0.8606
 
 Classification Report:
               precision    recall  f1-score   support
@@ -14,4 +14,4 @@ weighted avg       0.81      0.82      0.81      1409
 
 Confusion Matrix:
 [[937  99]
- [156 217]]
+ [155 218]]

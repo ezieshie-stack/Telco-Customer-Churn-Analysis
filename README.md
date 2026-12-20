@@ -76,4 +76,5 @@ Independent project. I did the analysis, the SQL and Python, the model and the r
   charges is roughly tenure times monthly charge, so it repeats information the model already has). Strongest risk
   factors: fiber optic internet; strongest protective factors: two-year and one-year contracts.
 - **Run it:** `pip install -r requirements.txt`, then `python src/01_load_telco_to_sqlite.py` and
-  `python src/10_ml_logistic_regression.py`.
+  `python src/10_ml_logistic_regression.py`. Library versions are pinned in `requirements.txt`; the figures in
+  `reports/model_metrics.txt` come from those versions.
